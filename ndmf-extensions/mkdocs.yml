@@ -1,0 +1,79 @@
+site_name: Ranhai's NDMF Extensions
+site_url: https://ranhai613.github.io/vrc-docs/ndmf-extensions/
+site_description: VRChat アバター向け NDMF 拡張のドキュメント
+
+theme:
+  name: material
+  language: ja
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - pymdownx.details
+  - pymdownx.superfences
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      reconfigure_material: true
+      languages:
+        - locale: ja
+          name: 日本語
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: Documentation for the VRChat avatar NDMF extension
+          nav_translations:
+            イントロ: Introduction
+            コンポーネント: Components
+            リリースノート: Release notes
+          extra:
+            social:
+              - icon: material/home
+                link: /vrc-docs/en/
+                name: VRChat Docs Home
+
+nav:
+  - イントロ: index.md
+  - コンポーネント:
+      - RNE Blendshape Animation Sync: components/blendshape-animation-sync.md
+      - RNE Skinned Mesh Constraint: components/skinned-mesh-constraint.md
+      - RNE Skinned Mesh Blendshape Constraint: components/skinned-mesh-blendshape-constraint.md
+      - RNE Skinned Mesh Bone Constraint: components/skinned-mesh-bone-constraint.md
+  - リリースノート: release-notes.md
+
+extra_css:
+  - stylesheets/palette.css
+
+extra:
+  social:
+    - icon: material/home
+      link: /vrc-docs/
+      name: VRChat ツールのドキュメント

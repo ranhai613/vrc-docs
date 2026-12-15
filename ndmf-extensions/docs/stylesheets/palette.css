@@ -1,0 +1,21 @@
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #155965;
+  --md-primary-fg-color--light: #207486;
+  --md-primary-fg-color--dark: #0e414a;
+  --md-primary-bg-color: #fff;
+  --md-accent-fg-color: #126579;
+  --md-accent-fg-color--transparent: #1265791a;
+  --md-accent-bg-color: #fff;
+  --md-typeset-a-color: #155965;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #24273a;
+  --md-default-fg-color: #cad3f5;
+  --md-primary-fg-color: #303449;
+  --md-primary-bg-color: #cad3f5;
+  --md-accent-fg-color: #91d7e3;
+  --md-accent-fg-color--transparent: #91d7e326;
+  --md-accent-bg-color: #24273a;
+  --md-typeset-a-color: #91d7e3;
+}
