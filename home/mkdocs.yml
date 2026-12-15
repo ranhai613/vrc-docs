@@ -43,3 +43,6 @@ plugins:
 
 nav:
   - ホーム: index.md
+
+extra_css:
+  - stylesheets/home.css

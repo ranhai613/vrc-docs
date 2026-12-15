@@ -19,3 +19,19 @@
   --md-accent-bg-color: #24273a;
   --md-typeset-a-color: #91d7e3;
 }
+
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  text-wrap: balance;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary {
+  background: #91d7e3;
+  border-color: #91d7e3;
+  color: #24273a;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary:is(:hover, :focus-visible) {
+  background: #b4e6ee;
+  border-color: #b4e6ee;
+}

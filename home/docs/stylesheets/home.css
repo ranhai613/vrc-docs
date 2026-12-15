@@ -1,0 +1,19 @@
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  text-wrap: balance;
+}
+
+.md-typeset .grid.cards > ul > li {
+  border-radius: 0.35rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary {
+  background: #b9c7ff;
+  border-color: #b9c7ff;
+  color: #202642;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary:is(:hover, :focus-visible) {
+  background: #dbe2ff;
+  border-color: #dbe2ff;
+}

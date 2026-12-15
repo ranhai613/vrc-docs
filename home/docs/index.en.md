@@ -8,7 +8,7 @@ hide:
 
 Installation and usage guides for VRChat Unity tools by ranhai613.
 
-[BOOTH shop](https://ranhai613.booth.pm/){ .md-button }
+[BOOTH shop](https://ranhai613.booth.pm/){ .md-button .md-button--primary }
 
 <div class="grid cards" markdown>
 

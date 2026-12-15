@@ -8,7 +8,7 @@ hide:
 
 ranhai613 が公開している VRChat 向け Unity ツールの導入方法と使い方をまとめています。
 
-[BOOTH ショップ](https://ranhai613.booth.pm/){ .md-button }
+[BOOTH ショップ](https://ranhai613.booth.pm/){ .md-button .md-button--primary }
 
 <div class="grid cards" markdown>
 
