@@ -1,6 +1,43 @@
-.md-typeset h1 {
-  color: var(--md-default-fg-color);
-  text-wrap: balance;
+.md-content:has(.home-hero) {
+  margin: 0;
+  padding: 0;
+}
+
+.md-content:has(.home-hero) .md-typeset > h1,
+.md-content:has(.home-hero) .md-typeset > p,
+.home-hero {
+  margin: 0;
+  padding: 2rem 1.25rem;
+  background: #1885a7;
+  color: #fff;
+  text-align: center;
+}
+
+.md-content:has(.home-hero) .md-typeset > h1 {
+  padding-bottom: 0;
+  color: #fff;
+}
+
+.md-content:has(.home-hero) .md-typeset > p {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.home-hero p {
+  margin: 0;
+}
+
+.home-hero .shop-button {
+  background: #fc4d50;
+  border-color: #fc4d50;
+  color: #fff;
+}
+
+.home-hero .x-button {
+  margin-left: 0.5rem;
+  background: #000;
+  border-color: #000;
+  color: #fff;
 }
 
 .md-typeset .grid.cards > ul > li {

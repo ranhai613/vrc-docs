@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <style>
+    .md-header__button.md-logo.docs-brand {
+      display: block;
+      flex: none;
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    .docs-brand:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    .md-typeset .docs-breadcrumbs {
+      margin: -.65rem 0 1.25rem;
+      font-size: .7rem;
+    }
+
+    .md-typeset .docs-breadcrumbs ol {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .35rem .55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .md-typeset .docs-breadcrumbs li {
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+      margin: 0;
+    }
+
+    .docs-breadcrumbs li + li::before {
+      width: .24rem;
+      height: .24rem;
+      border-top: 1px solid var(--md-default-fg-color--light);
+      border-right: 1px solid var(--md-default-fg-color--light);
+      transform: rotate(45deg);
+      content: "";
+    }
+
+    .docs-breadcrumbs a,
+    .docs-breadcrumbs [aria-current="page"] {
+      display: inline-flex;
+      align-items: center;
+      padding: .15rem .5rem;
+      border-radius: 1rem;
+    }
+
+    .docs-breadcrumbs [aria-current="page"] {
+      background: var(--md-default-fg-color--lightest);
+    }
+
+    .docs-breadcrumbs svg {
+      width: .85rem;
+      height: .85rem;
+      fill: currentColor;
+    }
+
+    .docs-breadcrumbs a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    .docs-pagination {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .8rem;
+      margin-top: 2rem;
+    }
+
+    .md-typeset .docs-pagination__card {
+      display: block;
+      padding: .65rem .85rem;
+      border: 1px solid var(--md-default-fg-color--lightest);
+      border-radius: .4rem;
+      overflow-wrap: anywhere;
+    }
+
+    .docs-pagination__card--next {
+      grid-column: 2;
+      text-align: end;
+    }
+
+    .docs-pagination__direction {
+      display: block;
+      color: var(--md-default-fg-color--light);
+      font-size: .65rem;
+    }
+
+    .md-typeset .docs-pagination__card:hover {
+      border-color: var(--md-accent-fg-color);
+    }
+
+    .docs-pagination__card:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 32rem) {
+      .docs-pagination {
+        grid-template-columns: 1fr;
+      }
+
+      .docs-pagination__card--next {
+        grid-column: 1;
+      }
+    }
+  </style>
+{% endblock %}
+
+{% block content %}
+  {% if config.extra.breadcrumbs %}
+    {% include "partials/docs-content.html" %}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}

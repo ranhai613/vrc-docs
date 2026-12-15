@@ -4,11 +4,16 @@ hide:
   - toc
 ---
 
-# VRChat tool documentation
+# ranhai613
 
-Installation and usage guides for VRChat Unity tools by ranhai613.
+Documentation for VRChat tools
 
-[BOOTH shop](https://ranhai613.booth.pm/){ .md-button .md-button--primary }
+<div class="home-hero" markdown>
+
+[BOOTH shop](https://ranhai613.booth.pm/){ .md-button .shop-button }
+[X](https://x.com/ranhai613_vrc){ .md-button .x-button }
+
+</div>
 
 <div class="grid cards" markdown>
 
@@ -22,6 +27,6 @@ Installation and usage guides for VRChat Unity tools by ranhai613.
 
     An NDMF extension for syncing animations to BlendShapes and attaching objects to skinned mesh surfaces.
 
-    [Read the documentation](/vrc-docs/ndmf-extensions/en/)
+    [Read the documentation](/vrc-docs/ndmf-extensions/en/) · [GitHub](https://github.com/ranhai613/ndmf-extensions)
 
 </div>

@@ -1,9 +1,10 @@
-site_name: ranhai613 VRChat Docs
+site_name: VRChat Docs
 site_url: https://ranhai613.github.io/vrc-docs/
 site_description: ranhai613 の VRChat 向けツールのドキュメント
 
 theme:
   name: material
+  custom_dir: ../overrides
   language: ja
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -11,14 +12,14 @@ theme:
       primary: indigo
       accent: teal
       toggle:
-        icon: material/weather-night
+        icon: material/weather-sunny
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: indigo
       accent: teal
       toggle:
-        icon: material/weather-sunny
+        icon: material/weather-night
         name: Switch to light mode
 
 markdown_extensions:
@@ -46,3 +47,6 @@ nav:
 
 extra_css:
   - stylesheets/home.css
+
+extra:
+  generator: false

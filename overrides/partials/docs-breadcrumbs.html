@@ -1,0 +1,23 @@
+{% set labels = {
+  "en": ("Breadcrumbs", "Home"),
+  "ja": ("パンくずリスト", "総合ホーム"),
+  "zh": ("面包屑导航", "总首页")
+} %}
+{% set language = config.theme.language %}
+{% set trail_label, home_label = labels.get(language, labels.en) %}
+{% set homepage = "/vrc-docs/en/" if language == "en" else "/vrc-docs/" %}
+<nav class="docs-breadcrumbs" aria-label="{{ trail_label }}">
+  <ol>
+    <li>
+      <a href="{{ homepage }}" aria-label="{{ home_label }}" title="{{ home_label }}">
+        <span aria-hidden="true">{% include ".icons/material/home.svg" %}</span>
+      </a>
+    </li>
+    {% if page.is_homepage or page.url == nav.homepage.url %}
+      <li><span aria-current="page">{{ config.site_name | e }}</span></li>
+    {% else %}
+      <li><a href="{{ nav.homepage.url | url }}">{{ config.site_name | e }}</a></li>
+      <li><span aria-current="page">{{ page.title | e }}</span></li>
+    {% endif %}
+  </ol>
+</nav>

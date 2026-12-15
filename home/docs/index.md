@@ -4,11 +4,16 @@ hide:
   - toc
 ---
 
-# VRChat ツールのドキュメント
+# ranhai613
 
-ranhai613 が公開している VRChat 向け Unity ツールの導入方法と使い方をまとめています。
+VRChat 向け Unity ツールのドキュメント
 
-[BOOTH ショップ](https://ranhai613.booth.pm/){ .md-button .md-button--primary }
+<div class="home-hero" markdown>
+
+[BOOTH ショップ](https://ranhai613.booth.pm/){ .md-button .shop-button }
+[X](https://x.com/ranhai613_vrc){ .md-button .x-button }
+
+</div>
 
 <div class="grid cards" markdown>
 
@@ -22,6 +27,6 @@ ranhai613 が公開している VRChat 向け Unity ツールの導入方法と�
 
     BlendShape にアニメーションを同期したり、小物をスキンメッシュの表面に追従させたりする NDMF 拡張です。
 
-    [ドキュメントを読む](/vrc-docs/ndmf-extensions/)
+    [ドキュメントを読む](/vrc-docs/ndmf-extensions/) · [GitHub](https://github.com/ranhai613/ndmf-extensions)
 
 </div>

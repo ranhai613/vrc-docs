@@ -7,11 +7,12 @@
 Python 3.13 と [uv](https://docs.astral.sh/uv/) を使用します。リポジトリのルートから実行してください。
 
 ```sh
-uv run --locked python scripts/build.py
-uv run --locked python -m http.server 8000 --bind 127.0.0.1 --directory site
+uv run --locked python scripts/build.py --serve
 ```
 
-[ローカルプレビュー](http://127.0.0.1:8000/vrc-docs/)で、公開時と同じパス構成を確認できます。
+１つのコマンドで３サイトを公開時と同じ URL 構成でプレビューできます。Markdown、CSS、画像、MkDocs 設定の変更を保存すると、自動で再ビルドされ、ブラウザーが更新されます。終了するときは `Ctrl+C` を押してください。 [ローカルプレビュー](http://127.0.0.1:8000/vrc-docs/)
+
+公開用のファイルを `site/vrc-docs/` に生成するには、`--serve` を外して実行します。
 
 ## 原稿を編集する
 

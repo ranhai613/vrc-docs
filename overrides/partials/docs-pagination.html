@@ -1,0 +1,16 @@
+{% if page.previous_page or page.next_page %}
+  <nav class="docs-pagination" aria-label="{{ lang.t('nav') }}">
+    {% if page.previous_page %}
+      <a class="docs-pagination__card" href="{{ page.previous_page.url | url }}" rel="prev">
+        <span class="docs-pagination__direction" lang="en">Previous</span>
+        <strong>{{ page.previous_page.title | e }}</strong>
+      </a>
+    {% endif %}
+    {% if page.next_page %}
+      <a class="docs-pagination__card docs-pagination__card--next" href="{{ page.next_page.url | url }}" rel="next">
+        <span class="docs-pagination__direction" lang="en">Next</span>
+        <strong>{{ page.next_page.title | e }}</strong>
+      </a>
+    {% endif %}
+  </nav>
+{% endif %}

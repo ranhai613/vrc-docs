@@ -1,0 +1,14 @@
+{% include "partials/tags.html" %}
+{% include "partials/actions.html" %}
+{% set heading, heading_end, body = page.content.partition("</h1>") %}
+{% if heading_end %}
+  {{ heading ~ heading_end }}
+{% else %}
+  <h1>{{ page.title | d(config.site_name, true) }}</h1>
+{% endif %}
+{% include "partials/docs-breadcrumbs.html" %}
+{{ body if heading_end else page.content }}
+{% include "partials/source-file.html" %}
+{% include "partials/feedback.html" %}
+{% include "partials/comments.html" %}
+{% include "partials/docs-pagination.html" %}
