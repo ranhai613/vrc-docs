@@ -7,6 +7,9 @@
 .md-content:has(.home-hero) .md-typeset > p,
 .home-hero {
   margin: 0;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  box-sizing: border-box;
   padding: 2rem 1.25rem;
   background: #1885a7;
   color: #fff;
@@ -16,6 +19,7 @@
 .md-content:has(.home-hero) .md-typeset > h1 {
   padding-bottom: 0;
   color: #fff;
+  box-shadow: 0 -3rem 0 #1885a7;
 }
 
 .md-content:has(.home-hero) .md-typeset > p {

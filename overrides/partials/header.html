@@ -53,6 +53,9 @@
         {% include "partials/search.html" %}
       {% endif %}
     {% endif %}
+    {% if config.extra.header_github %}
+        <a href="{{ config.extra.header_github }}" class="md-header__button md-icon" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener">{% include ".icons/github.svg" %}</a>
+      {% endif %}
     {% if config.repo_url %}
       <div class="md-header__source">
         {% include "partials/source.html" %}

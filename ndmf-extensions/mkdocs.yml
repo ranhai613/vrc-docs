@@ -81,6 +81,7 @@ extra_css:
 extra:
   generator: false
   breadcrumbs: true
+  header_github: https://github.com/ranhai613/ndmf-extensions
   social:
     - icon: material/home
       link: /vrc-docs/

@@ -35,3 +35,7 @@
   background: #b4e6ee;
   border-color: #b4e6ee;
 }
+.md-header {
+  background-color: #176c87;
+  --md-primary-bg-color: #fff;
+}
